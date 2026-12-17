@@ -1,8 +1,8 @@
 # The 3-Minute Barista Cold Brew Concentrate Formula
 
-[![make.fun competition](https://img.shields.io/badge/make.fun-competition-blue)](https://make.fun/c/u-bryanphan-the-3-minute-barista-cold-brew-b7bdcc5f)
-[![Python 3](https://img.shields.io/badge/Python-3-green)](https://make.fun/c/u-bryanphan-the-3-minute-barista-cold-brew-b7bdcc5f)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow)](https://make.fun/c/u-bryanphan-the-3-minute-barista-cold-brew-b7bdcc5f)
+[![make.fun](https://make.fun/badge/u-bryanphan-the-3-minute-barista-cold-brew-b7bdcc5f.svg)](https://make.fun/bounty/u-bryanphan-the-3-minute-barista-cold-brew-b7bdcc5f)
+[![rank](https://make.fun/badge/u-bryanphan-the-3-minute-barista-cold-brew-b7bdcc5f/heruruben-hub/the-3-minute-barista-cold-brew-20261217/rank.svg)](https://make.fun/bounty/u-bryanphan-the-3-minute-barista-cold-brew-b7bdcc5f/leaderboard)
+[![reward](https://make.fun/badge/u-bryanphan-the-3-minute-barista-cold-brew-b7bdcc5f/heruruben-hub/the-3-minute-barista-cold-brew-20261217/reward.svg)](https://make.fun/bounty/u-bryanphan-the-3-minute-barista-cold-brew-b7bdcc5f)
 
 A small Python program (standard library only) that writes one short home
 cold brew concentrate recipe — exact coffee and water weights, a grind cue,
